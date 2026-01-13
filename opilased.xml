@@ -13,22 +13,28 @@
         <nimi>joosep</nimi>
         <isikukood>5636218462</isikukood>
         <eriala>kunstnik</eriala>
+        <elukoht>
         <linn>hummuli</linn>
         <maakond>valgamaa</maakond>
+        </elukoht>
     </opilane>
     <opilane>
         <nimi>kaspar</nimi>
         <isikukood>85857343</isikukood>
         <eriala>õmbleja</eriala>
+        <elukoht>
         <linn>tolluste</linn>
         <maakond>saaremaa</maakond>
+        </elukoht>
     </opilane>
     <opilane>
         <nimi>lissu</nimi>
         <isikukood>4857762345</isikukood>
         <eriala>juuksur</eriala>
+        <elukoht>
         <linn>Türi</linn>
         <maakond>Harjumaa</maakond>
+        </elukoht>
     </opilane>
     <opilane>
         <nimi>grete</nimi>
