@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<opilased>
+    <opilane>
+        <nimi>ford</nimi>
+        <isikukood>556883261</isikukood>
+        <eriala>Tarkvara arendaja</eriala>
+        <elukoht>
+            <linn>Tallinn</linn>
+            <maakond>Harjumaa</maakond>
+        </elukoht>
+    </opilane>
+    <opilane>
+        <nimi>joosep</nimi>
+        <isikukood>5636218462</isikukood>
+        <eriala>kunstnik</eriala>
+        <linn>hummuli</linn>
+        <maakond>valgamaa</maakond>
+    </opilane>
+    <opilane>
+        <nimi>kaspar</nimi>
+        <isikukood>85857343</isikukood>
+        <eriala>õmbleja</eriala>
+        <linn>tolluste</linn>
+        <maakond>saaremaa</maakond>
+    </opilane>
+    <opilane>
+        <nimi>lissu</nimi>
+        <isikukood>4857762345</isikukood>
+        <eriala>juuksur</eriala>
+        <linn>Türi</linn>
+        <maakond>Harjumaa</maakond>
+    </opilane>
+    <opilane>
+        <nimi>grete</nimi>
+        <isikukood>856716354</isikukood>
+        <eriala>automaatik</eriala>
+        <elukoht>
+            <linn>Tartu</linn>
+            <maakond>Tartumaa</maakond>
+        </elukoht>
+    </opilane>
+</opilased>
