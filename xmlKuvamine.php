@@ -6,8 +6,16 @@ function ErialaOtsing($paring){
     $tulemus=array();
     foreach ($opilased->opilane as $opilane){
         if(substr($opilane->eriala, 0, strlen($paring)) ==
-            strtolower($paring)){
+            strtolower($paring)) {
             array_push($tulemus, $opilane);
+        }  else if (substr(strtolower($opilane->nimi), 0, strlen($paring))
+            == strtolower($paring)) {
+                array_push($tulemus, $opilane);
+            } else if (substr(strtolower($opilane->isikukood), 0, strlen($paring))
+                    == strtolower($paring)) {
+                    array_push($tulemus, $opilane);
+
+
 
         };
     }
@@ -29,8 +37,8 @@ echo "1.õpilase nimi: ".$opilased->opilane[0]->nimi
 //kõik õpilased
 ?>
 <form action="?" method="post">
-    <label for="otsing">Eriala:</label>
-    <input type="text" name="otsing" id="otsing">
+    <label for="otsing">Otsi:</label>
+    <input type="text" name="otsing" id="otsing" placeholder="nimi | eriala | isikukood">
     <input type="submit" value="OK">
 </form>
 <?php
