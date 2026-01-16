@@ -21,7 +21,6 @@ if(isset($_GET['kustuta'])){
         // Laadi XML fail uuesti
         $opilased=simplexml_load_file("opilased.xml");
 
-        echo "<script>alert('Õpilane kustutatud!');</script>";
     }
 }
 
@@ -230,10 +229,6 @@ if(!empty($_POST['otsing'])){
         }
         echo "</div></td>";
 
-        // Kustuta nupp
-        echo "<td>";
-        echo "<a href='?kustuta=".$opilane->isikukood."' class='kustuta-nupp' onclick='return confirm(\"Kas oled kindel, et soovid õpilase kustutada?\")'>Kustuta</a>";
-        echo "</td>";
 
         echo "</tr>";
     }
@@ -280,7 +275,7 @@ if(!empty($_POST['otsing'])){
 
         // Kustuta nupp
         echo "<td>";
-        echo "<a href='?kustuta=".$opilane->isikukood."' class='kustuta-nupp' onclick='return confirm(\"Kas oled kindel, et soovid õpilase kustutada?\")'>Kustuta</a>";
+        echo "<a href='?kustuta=".$opilane->isikukood."' class='kustuta-nupp' onclick=>Kustuta</a>";
         echo "</td>";
 
         echo "</tr>";
