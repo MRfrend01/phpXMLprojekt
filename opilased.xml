@@ -4,72 +4,108 @@
     <nimi>ford</nimi>
     <isikukood>556883261</isikukood>
     <eriala>Tarkvara arendaja</eriala>
+    <pilt>https://via.placeholder.com/150</pilt>
     <elukoht>
       <linn>Tallinn</linn>
       <maakond>Harjumaa</maakond>
     </elukoht>
+    <aine>
+      <nimetus>Programmeerimine</nimetus>
+      <hinne>5</hinne>
+    </aine>
+    <aine>
+      <nimetus>Matemaatika</nimetus>
+      <hinne>4</hinne>
+    </aine>
   </opilane>
   <opilane>
     <nimi>joosep</nimi>
     <isikukood>5636218462</isikukood>
     <eriala>kunstnik</eriala>
+    <pilt>https://via.placeholder.com/150</pilt>
     <elukoht>
       <linn>hummuli</linn>
       <maakond>valgamaa</maakond>
     </elukoht>
+    <aine>
+      <nimetus>Joonistamine</nimetus>
+      <hinne>5</hinne>
+    </aine>
+    <aine>
+      <nimetus>Kunstiajalugu</nimetus>
+      <hinne>5</hinne>
+    </aine>
   </opilane>
   <opilane>
     <nimi>kaspar</nimi>
     <isikukood>85857343</isikukood>
     <eriala>õmbleja</eriala>
+    <pilt>https://via.placeholder.com/150</pilt>
     <elukoht>
       <linn>tolluste</linn>
       <maakond>saaremaa</maakond>
     </elukoht>
+    <aine>
+      <nimetus>Õmblemine</nimetus>
+      <hinne>4</hinne>
+    </aine>
+    <aine>
+      <nimetus>Disain</nimetus>
+      <hinne>5</hinne>
+    </aine>
   </opilane>
   <opilane>
     <nimi>lissu</nimi>
     <isikukood>4857762345</isikukood>
     <eriala>juuksur</eriala>
+    <pilt>https://via.placeholder.com/150</pilt>
     <elukoht>
       <linn>Türi</linn>
       <maakond>Harjumaa</maakond>
     </elukoht>
+    <aine>
+      <nimetus>Juuksuritöö</nimetus>
+      <hinne>5</hinne>
+    </aine>
+    <aine>
+      <nimetus>Klienditeenindus</nimetus>
+      <hinne>4</hinne>
+    </aine>
   </opilane>
   <opilane>
     <nimi>grete</nimi>
     <isikukood>856716354</isikukood>
     <eriala>automaatik</eriala>
+    <pilt>https://via.placeholder.com/150</pilt>
     <elukoht>
       <linn>Tartu</linn>
       <maakond>Tartumaa</maakond>
     </elukoht>
+    <aine>
+      <nimetus>Automaatika</nimetus>
+      <hinne>5</hinne>
+    </aine>
+    <aine>
+      <nimetus>Elektrotehnika</nimetus>
+      <hinne>4</hinne>
+    </aine>
   </opilane>
   <opilane>
-    <nimi>jaanus</nimi>
-    <isikukood>45646234</isikukood>
-    <eriala>kodutu</eriala>
+    <nimi>test</nimi>
+    <isikukood>test</isikukood>
+    <eriala>test</eriala>
+    <pilt>data:image/jpeg;base64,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</pilt>
     <elukoht>
-      <linn>jasd</linn>
-      <maakond>sda</maakond>
+      <linn>test</linn>
+      <maakond>test</maakond>
     </elukoht>
-  </opilane>
-  <opilane>
-    <nimi>1111</nimi>
-    <isikukood>111111111111111111</isikukood>
-    <eriala>1111111111111111</eriala>
-    <elukoht>
-      <linn>11111111111111</linn>
-      <maakond>1111111111111</maakond>
-    </elukoht>
-  </opilane>
-  <opilane>
-    <nimi>ttttttt</nimi>
-    <isikukood>ttttttt</isikukood>
-    <eriala>tttttttt</eriala>
-    <elukoht>
-      <linn>ttttt</linn>
-      <maakond>tttt</maakond>
-    </elukoht>
+    <aine>
+      <nimetus>test</nimetus>
+      <hinne>4</hinne>
+    </aine>
+    <aine>
+      <nimetus>test</nimetus>
+      <hinne>3</hinne>
+    </aine>
   </opilane>
 </opilased>

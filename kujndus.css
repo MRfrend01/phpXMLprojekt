@@ -373,3 +373,60 @@ body:active {
     background: linear-gradient(45deg, #00fff2, #ffff00);
     box-shadow: 0 0 20px #00fff2;
 }
+.opilane-pilt {
+    max-width: 150px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+.ained-list {
+    margin: 10px 0;
+    padding: 10px;
+    background: rgba(0, 255, 242, 0.1);
+    border-radius: 5px;
+}
+.aine-item {
+    margin: 5px 0;
+    padding: 5px;
+    background: rgba(255, 0, 222, 0.1);
+    border-left: 3px solid #00fff2;
+    padding-left: 10px;
+}
+.opilane-pilt {
+    max-width: 150px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+.ained-list {
+    margin: 10px 0;
+    padding: 10px;
+    background: rgba(0, 255, 242, 0.1);
+    border-radius: 5px;
+}
+.aine-item {
+    margin: 5px 0;
+    padding: 5px;
+    background: rgba(255, 0, 222, 0.1);
+    border-left: 3px solid #00fff2;
+    padding-left: 10px;
+}
+.kustuta-nupp {
+    background: linear-gradient(45deg, #ff0000, #ff00de);
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.6);
+    transition: all 0.3s;
+    font-family: 'Orbitron', monospace;
+    text-decoration: none;
+    display: inline-block;
+}
+.kustuta-nupp:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px #ff0000, 0 0 50px #ff00de;
+}
